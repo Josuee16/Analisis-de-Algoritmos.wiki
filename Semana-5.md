@@ -10,7 +10,7 @@ Ejemplo: O(n²) → el tiempo de ejecución crece, como mucho, al cuadrado del t
 Ω(f(n)) – Omega:
 Cota inferior. Representa el mejor caso garantizado.
 
-Ejemplo: Ω(n) → el algoritmo tarda al menos proporcional a n.
+## Ejemplo: Ω(n) → el algoritmo tarda al menos proporcional a n.
 
 Θ(f(n)) – Theta:
 Cota ajustada. Indica que el algoritmo siempre tarda en el orden de f(n), sin importar el caso.
