@@ -214,5 +214,10 @@ class Kruskal {
     }
 }
 ```
+## Resultado
+<img width="662" height="520" alt="image" src="https://github.com/user-attachments/assets/6159b9f8-39c0-46d3-a729-787f307aabb7" />
+
+
+<img width="669" height="200" alt="image" src="https://github.com/user-attachments/assets/b8f49a05-a158-438d-9b7b-9e4fd2d7cbea" />
 
 
