@@ -141,6 +141,8 @@ public class GeneradorCongruencialLineal {
 ## Resultado en Consola con la Semilla 100:
 <img width="463" height="294" alt="image" src="https://github.com/user-attachments/assets/8af1daaa-4bc1-4989-863b-429cde33b517" />
 
+
+
 ##Taller: 
 <img width="828" height="836" alt="image" src="https://github.com/user-attachments/assets/a4e5ef1c-356e-461e-a035-f6ddd9a766b0" />
 
