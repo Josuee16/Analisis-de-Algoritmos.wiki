@@ -1,0 +1,1 @@
+# En esta semana se desarrollo el Examen Bimestral  por lo cual no hubo contenido a trabajar 
