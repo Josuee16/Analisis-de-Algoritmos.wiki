@@ -139,6 +139,6 @@ public class KruskalAlgorithm {
 
 ```
 ## Resultado esperado en base al código
-<img width="946" height="253" alt="image" src="https://github.com/user-attachments/assets/b7e43b41-46d1-45d1-9c72-c26b8aa26c71" />
+<img width="558" height="201" alt="image" src="https://github.com/user-attachments/assets/84e6c67a-098e-4ac6-838b-58686b3de7df" />
 
 
